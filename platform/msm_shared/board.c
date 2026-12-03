@@ -78,6 +78,7 @@ static void platform_detect(void)
 	 */
 	format_major = (format & 0xffff0000) >> 16;
 	format_minor = format & 0x0000ffff;
+	dprintf(CRITICAL, "board info format %u.%u\n", format_major, format_minor);
 
 	if (format_major == 0x0)
 	{
