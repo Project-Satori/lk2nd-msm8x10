@@ -90,6 +90,12 @@ void gpio_config_blsp_i2c(uint8_t blsp_id, uint8_t qup_id)
 				gpio_tlmm_config(15, 2, GPIO_OUTPUT, GPIO_NO_PULL,
 					GPIO_8MA, GPIO_DISABLE);
 			break;
+			case QUP_ID_5:
+				gpio_tlmm_config(22, 2, GPIO_OUTPUT, GPIO_NO_PULL,
+						GPIO_8MA, GPIO_DISABLE);
+				gpio_tlmm_config(23, 2, GPIO_OUTPUT, GPIO_NO_PULL,
+						GPIO_8MA, GPIO_DISABLE);
+			break;
 			default:
 				dprintf(CRITICAL, "Incorrect QUP id %d\n",qup_id);
 				ASSERT(0);
